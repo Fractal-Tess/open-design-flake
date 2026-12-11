@@ -25,11 +25,11 @@
     "source": {
       "flake": false,
       "locked": {
-        "lastModified": 1796774948,
-        "narHash": "sha256-12tMNEz+CuhOCXVKPZxusDXLkr5hZKvn9FSulqd6seA=",
+        "lastModified": 1796880737,
+        "narHash": "sha256-ocYLOVPl0aouHNWww5wgX584sq2zVySyowxOmHFyG4Y=",
         "owner": "nexu-io",
         "repo": "open-design",
-        "rev": "7a50edc86d8bfc64dd702b3ebf33b438c4c22ac5",
+        "rev": "5898d2fe6b4fe3696dac5b813a52a2ddeabbff45",
         "type": "github"
       },
       "original": {
